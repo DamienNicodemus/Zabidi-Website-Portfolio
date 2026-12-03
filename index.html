@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<title>IMD318 Individual Assignment</title>
+    	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  	<link rel="stylesheet" href="websitestyle.css">
+</head>
+
+<body>
+
+  	<header class="header">
+    		<img class="logo" src="uitmlogo.png" alt="UiTM Logo">
+
+    		<nav class="menu">
+      			<a href="index.html" class="active">Home</a>
+      			<a href="background.html">Background</a>
+      			<a href="achievement.html">Achievement</a>
+      			<a href="gallery.html">Gallery</a>
+      			<a href="contact.html">Contact</a>
+    		</nav>
+  	</header>
+
+ 	<div class="clock">
+  		<div class="clock-date"></div>
+  		<div class="clock-time"></div>
+	</div>
+
+	<script>
+  		function tick() {
+    			var now = new Date();
+    			var box = document.querySelector(".clock");
+    			box.querySelector(".clock-date").textContent = now.toLocaleDateString("en-GB", {
+      			weekday: "long", day: "numeric", month: "long", year: "numeric"
+    			});
+    			box.querySelector(".clock-time").textContent = now.toLocaleTimeString("en-GB");
+  			}
+  			tick();
+  			setInterval(tick, 1000);
+	</script>	
+
+  	<main class="home">
+
+    		<div class="intro">
+      			<p class="hello">Welcome to my portfolio</p>
+      			<h1>Hi, I'm Zabidi</h1>
+      			<p class="about">Take a look around to know more about me.</p>
+      			<a href="background.html" class="button">View my background</a>
+		</div>
+
+		<div class="social">
+        		<a href="https://www.tiktok.com/@yassa12aa"><i class="fa-brands fa-tiktok"></i></a>
+        		<a href="https://www.facebook.com/yassa.mal.473759"><i class="fa-brands fa-facebook-f"></i></a>
+        		<a href="https://www.instagram.com/yassa.mal?fqnt=cWw4MjNkZzlkbmN2"><i class="fa-brands fa-instagram"></i></a>
+      		</div>
+
+    		<div class="circle">
+      			<img src="zabidi(4).png" alt="Photo of Zabidi">
+    		</div>
+
+  	</main>
+
+	<footer>
+		<center>
+			<p>Copyright &copy; Damien Nicodemus Anak Nuing 2026.</p>
+			<p>This website is developed to fulfilled the requirements IMD318</p>
+		</center>
+	</footer>
+
+</body>
+
+</html>
