@@ -141,7 +141,6 @@ body {
 .background {
   display: flex;
   flex-direction: row-reverse;
-  flex-wrap: wrap;
   align-items: stretch;
   gap: 40px;
   max-width: 1000px;
