@@ -141,6 +141,7 @@ body {
 .background {
   display: flex;
   flex-direction: row-reverse;
+  flex-wrap: wrap;
   align-items: stretch;
   gap: 40px;
   max-width: 1000px;
@@ -205,6 +206,20 @@ body {
   margin-bottom: 10px;
   line-height: 1.5;
 }
+
+.background .box {
+  flex: 1 1 40%;
+}
+
+.info-list {
+  padding-left: 20px;
+  line-height: 2;
+}
+
+.info-list li::marker {
+  color: var(--purple);
+}
+
 
 /*Achievement*/
 .achievements {
